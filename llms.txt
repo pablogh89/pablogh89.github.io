@@ -15,7 +15,7 @@ This site hosts writing samples covering editorial governance, API description s
 
 ## Machine-Readable Assets & Raw Sources
 
-- [Sample OpenAPI 3.0 Specification (JSON)](https://pablogh89.github.io/assets/openapi.json): Raw OpenAPI spec demonstrating API documentation description guidelines.
+- [Sample OpenAPI 3.0 Specification (JSON)](https://pablogh89.github.io/assets/openapi.json): Raw OpenAPI spec demonstrating the API documentation description guidelines.
 - [General Guidelines (Raw Markdown)](https://raw.githubusercontent.com/pablogh89/portfolio/main/docs/style-guide/general.md): Plain Markdown source of the general style guide.
 - [API Docs Description Guidelines (Raw Markdown)](https://raw.githubusercontent.com/pablogh89/portfolio/main/docs/style-guide/api-description-guide.md): Plain Markdown source of the API description rules.
 - [List Guidelines (Raw Markdown)](https://raw.githubusercontent.com/pablogh89/portfolio/main/docs/style-guide/lists.md): Plain Markdown source of the list formatting rules.
